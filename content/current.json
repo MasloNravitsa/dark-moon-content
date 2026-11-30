@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "publication_date": "2026-11-30",
+  "tarot": {
+    "id": "sun_xix",
+    "name": "Солнце",
+    "number": 19,
+    "position": "upright"
+  },
+  "horoscopes": {}
+}
